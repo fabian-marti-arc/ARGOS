@@ -10,25 +10,37 @@
 // TODO: implement ex_0030_InputComplex, ex_0030_SumComplex, ex_0030_DiffComplex, ex_0030_PrintComplex and ex_0030_Complex
 Complex ex_0030_InputComplex(void)
 {
-    int status = 0;
-    double imaginary, real;
+    double real = 0;
+    double imaginary = 0;
+    int c = 0;
+    bool valid = false;
+    Complex res;
+
     do
     {
+        int status = 0;
+
         printf("Please enter a complex number (r,i): ");
         status = scanf(" ( %lf , %lf )", &real, &imaginary);
 
+        if (status == 2)
         {
-            int c;
-            do
-            {
-                c = getchar();
-            } while (c != '\n' && c != EOF);
+            valid = true;
         }
-    } while (status != 2 && status != EOF);
 
-    Complex complex = {real, imaginary};
+        while ((c = getchar()) != '\n' && c != EOF)
+        {
+            if (c != ' ' && c != '\t')
+            {
+                valid = false;
+            }
+        }
+    } while (!valid && c != EOF);
 
-    return complex;
+    res.real = real;
+    res.imaginary = imaginary;
+
+    return res;
 }
 
 Complex ex_0030_SumComplex(Complex a, Complex b)
