@@ -9,6 +9,8 @@
 
 int main(void)
 {
+  char **grid = ex_0207_Alloc2dGrid(1, 2, '.');
 
+  printf("%c", grid[0][1]);
   return 0;
 }

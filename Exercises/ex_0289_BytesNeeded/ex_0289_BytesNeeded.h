@@ -9,5 +9,6 @@
 // Local includes
 
 // Function prototypes
+size_t ex_0289_BytesNeeded(int);
 
 #endif // EX_0289_BYTESNEEDED_H

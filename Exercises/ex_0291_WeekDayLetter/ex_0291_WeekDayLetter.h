@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+char ex_0291_WeekDayLetter(int, int);
 
 #endif // EX_0291_WEEKDAYLETTER_H

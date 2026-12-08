@@ -8,5 +8,6 @@
 // Local includes
 
 // Function prototypes
+char *ex_0292_DuplicateString(const char *);
 
 #endif // EX_0292_DUPLICATESTRING_H

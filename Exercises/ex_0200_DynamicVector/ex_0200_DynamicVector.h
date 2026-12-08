@@ -16,5 +16,6 @@ typedef struct
 } Vector;
 
 // Function prototypes
+int ex_0200_DynamicVector(Vector *, int);
 
 #endif // EX_0200_DYNAMICVECTOR_H

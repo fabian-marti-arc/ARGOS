@@ -9,5 +9,6 @@
 // Local includes
 
 // Function prototypes
+size_t ex_0288_SizeOfType(const char *, int);
 
 #endif // EX_0288_SIZEOFTYPE_H
