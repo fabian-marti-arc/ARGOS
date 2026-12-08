@@ -8,5 +8,5 @@
 // Local includes
 
 // Function prototypes
-
+void ex_0036_FunctionsPointers(double *, int, double (*)(double));
 #endif // EX_0036_FUNCTIONSPOINTERS_H
